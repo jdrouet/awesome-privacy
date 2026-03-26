@@ -1079,6 +1079,22 @@ categories:
         enables you to sync & backup your emails to your own desktop mail client.
         It works well with Thunderbird, Microsoft Outlook and others
 
+    ###############################
+    ###### Product Messaging ######
+    ###############################
+    - name: Product Messaging
+      alternativeTo: ['Customer.io', 'Brevo', 'Intercom', 'ActiveCampaign']
+      services:
+      - name: Timonier
+        url: https://timonier.eu
+        icon: https://timonier.eu/favicon.ico
+        description: |
+          A European product messaging and customer journey orchestration platform for
+          event-driven messaging across email, push notifications, in-app messages and
+          webhooks. Built with EU-only data centers, Cloud Act free, with no US sub-processors.
+          Offers an API-first architecture with official SDKs (TypeScript, Go, Rust) and a
+          Terraform provider.
+
     ##########################
     ###### VOIP Clients ######
     ##########################
